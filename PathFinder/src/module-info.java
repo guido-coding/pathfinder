@@ -1,0 +1,6 @@
+/**
+ * 
+ */
+module PathFinder {
+	exports pathfinder;
+}
